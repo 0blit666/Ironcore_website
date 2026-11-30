@@ -213,3 +213,11 @@ textarea{min-height:150px;resize:vertical}
 @keyframes coreBlink{50%{opacity:.35}}
 @keyframes coreGlitch{0%,100%{filter:none;transform:scale(1.07)}91%{filter:drop-shadow(-3px 0 0 #2EC4B6) drop-shadow(3px 0 0 #FF5577);transform:scale(1.07) translateX(2px)}94%{filter:drop-shadow(3px 0 0 #2EC4B6) drop-shadow(-3px 0 0 #4C9BFF);transform:scale(1.07) translateX(-2px)}97%{filter:none;transform:scale(1.07)}}
 @media (prefers-reduced-motion:reduce){.dial .core *{animation:none!important;transition:none!important}}
+
+/* Home: compact hero so the whole dial fits on first load */
+.home-hero{padding:26px 0 0}
+.home-hero .kicker{font-size:11px;padding:6px 12px}
+.home-hero h1{font-size:clamp(28px,3.2vw,44px);margin:12px 0 8px}
+.home-hero .lead{font-size:16px}
+.home-hero + section .dial-zone{padding-top:0}
+.home-hero + section .dial{max-width:min(760px,max(380px,calc(100vh - 250px)))}
