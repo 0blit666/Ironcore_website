@@ -136,3 +136,12 @@ textarea{min-height:150px;resize:vertical}
 .copy{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);color:var(--steel-d);font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 @media (max-width:800px){.foot-grid{grid-template-columns:1fr}}
 .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;color:#000;padding:8px;z-index:99}
+
+/* Odoo app icons + Sage modules */
+.card .app-ic{display:block;width:52px;height:52px;margin-bottom:14px;border-radius:10px}
+.mods{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.mod{display:flex;gap:16px;align-items:flex-start;background:rgba(11,24,40,.82);border:1px solid var(--line);border-radius:12px;padding:20px;transition:.2s}
+.mod:hover{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.mod .mono{flex:none;width:52px;height:52px;border-radius:10px;border:1.5px solid var(--accent);color:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:17px;letter-spacing:1px;background:rgba(34,227,106,.07)}
+.mod h3{margin:2px 0 4px;font-size:17px}
+.mod p{margin:0;color:var(--muted);font-size:14px}
