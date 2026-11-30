@@ -154,3 +154,25 @@ textarea{min-height:150px;resize:vertical}
 .card-link .guide{display:inline-block;margin-top:12px;font-size:13px;font-weight:700;color:var(--accent);opacity:.85}
 .card-link:hover{border-color:var(--accent);transform:translateY(-2px)}
 .card-link:hover .guide{opacity:1;text-decoration:underline}
+
+/* VMS landing page */
+.vms-hero{background:radial-gradient(900px 380px at 15% 0%,rgba(46,196,182,.16),transparent 70%)}
+.vms-hero h1{max-width:900px}
+.vms-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.vms-count{margin-top:22px;color:var(--steel);font-size:15px}
+.vms-count b{color:var(--teal-2);font-size:22px;margin-right:4px}
+.vms-path .path-n{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--teal);color:var(--teal-2);display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:14px}
+.vms-steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s}
+.vms-steps li{counter-increment:s;background:rgba(11,24,40,.82);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:6px}
+.vms-steps li:before{content:counter(s);font-weight:900;font-size:28px;color:var(--teal)}
+.vms-steps b{font-size:17px;color:#fff}.vms-steps span{color:var(--muted);font-size:14px}
+@media(max-width:860px){.vms-steps{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.vms-steps{grid-template-columns:1fr}}
+.vms-hero .lead{margin:16px 0 0;max-width:760px;text-align:left}
+.vms-banner{display:grid;grid-template-columns:auto 1fr auto;gap:32px;align-items:center;padding:34px 38px;border-radius:18px;border:1px solid rgba(46,196,182,.45);background:radial-gradient(ellipse at 0% 50%,rgba(46,196,182,.16),transparent 60%),rgba(11,24,40,.85)}
+.vms-badge{width:118px;height:118px;border-radius:50%;border:2px solid var(--teal);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-weight:900;font-size:15px;line-height:1.15;color:#fff;box-shadow:0 0 28px rgba(46,196,182,.35);text-transform:uppercase;letter-spacing:.5px}
+.vms-badge span{color:var(--teal-2);font-size:13px;letter-spacing:2px;margin-bottom:3px}
+.vms-text h2{margin:8px 0 8px;font-size:28px}
+.vms-text p{margin:0;color:#B8C7D6}
+.vms-cta{display:flex;flex-direction:column;gap:10px}
+@media(max-width:860px){.vms-banner{grid-template-columns:1fr;text-align:left;padding:26px}.vms-cta{flex-direction:row;flex-wrap:wrap}}
